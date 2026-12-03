@@ -7,7 +7,7 @@ const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBh
 
 // Admin
 const ADMIN_EMAIL = 'thedogexperience59@gmail.com';
-const ADMIN_UUID  = 'c0a425b5-4e93-49f2-9938-38e3540893de';
+const ADMIN_UUID  = 'ff9c9d79-ce8f-48e9-9f42-18ecbd085a60';
 
 // EmailJS
 const EMAILJS_PUBLIC_KEY      = 'cPPSGLSX0DM7sDsS2';
